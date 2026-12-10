@@ -116,6 +116,12 @@ Plataforma principal de laboratorios interactivos: [Acceso a KodeKloud Studio La
 
 ---
 
+## 🤖 IA aplicada (Oracle University)
+
+- [ ] Oracle Agentic AI Foundations: (Planificado) Prácticas con LangChain, MCP y OpenAI Agents SDK. Curso: 6 h 28 min. Examen de certificación gratuito (1Z0-1157-26).
+
+---
+
 ## ☁️ Cloud Computing (Google Cloud)
 
 Hoja de ruta estratégica para escalar infraestructuras locales (Homelab) a entornos Cloud empresariales:
