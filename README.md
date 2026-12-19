@@ -150,6 +150,27 @@ Plataforma principal de laboratorios interactivos: [Acceso a KodeKloud Studio La
 
 ---
 
+### 📅 Plan de ejecución (desde el 19/12/2026)
+
+Ritmo flexible, 3-4 h/semana, sin deuda si una semana se tuerce. Prioridad: evaluación de agentes primero, certificación GH-600 después.
+
+| Cuándo | Qué | Tiempo |
+| --- | --- | --- |
+| Sáb 19/12/2026 | Registro en el intensivo de Kaggle + LangChain *Improving Agents With Evals*, módulos 0-1 | ~1 h 15 min |
+| Dom 20/12/2026 | LangChain *Improving Agents With Evals*, módulos 2-3 y capstone | ~1 h |
+| 21-23/12/2026 | Nada: cierre del Sprint 1 de MyTalent y compra de Navidad | — |
+| 26-27/12/2026 | DeepLearning.AI *Adapting Web Applications for AI Agents* | ~2 h 15 min en 2 sesiones |
+| 28-30/12/2026 | DeepLearning.AI *Evaluating and Improving Agentic Applications* | 3 sesiones de ~1 h |
+| 02-03/01/2027 | Aplicar lo aprendido: mini-benchmark de evaluación para una función de MyTalent | ~2 h |
+| 25-29/01/2027 | Google + Kaggle *5-Day AI Evaluation Intensive* (lunes y miércoles en diferido por la clínica) | ~1 h/día |
+| Feb-mar 2027 | Preparación GH-600 (2 h/semana) y examen cuando el presupuesto lo permita | 6-8 semanas |
+| Primavera 2027 | Microsoft AI-103, tras GH-600 | — |
+| Finales 2027 | Google Cloud Professional Agentic Architect, tras avanzar en la ruta GCP ACE | — |
+
+Descartados por ahora: CompTIA AgentOps+ (pide 3-4 años de DevOps) y Anthropic CCDV-F (solo empleados de partners).
+
+---
+
 ## ☁️ Cloud Computing (Google Cloud)
 
 Hoja de ruta estratégica para escalar infraestructuras locales (Homelab) a entornos Cloud empresariales:
