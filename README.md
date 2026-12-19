@@ -122,6 +122,34 @@ Plataforma principal de laboratorios interactivos: [Acceso a KodeKloud Studio La
 
 ---
 
+## 🚀 IA reciente: evaluación y agentes en producción (añadido 19/12/2026)
+
+### Cursos cortos y gratuitos
+
+- [ ] **Google + Kaggle · 5-Day AI Evaluation Intensive:** Curso intensivo gratuito del 25 al 29/01/2027 sobre evaluación rigurosa de agentes (dejar atrás los «vibe checks»). Registro abierto. [Anuncio oficial](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)
+
+- [ ] **LangChain Academy · Improving Agents With Evals:** Gratis, unas 2 h. Evals offline y en producción, jueces LLM, evals en CI con GitHub Actions y monitorización con LangSmith. Actualizado en diciembre de 2026 con módulo avanzado.
+
+- [ ] **DeepLearning.AI · Evaluating and Improving Agentic Applications:** Publicado el 04/11/2026, con Arize Phoenix. Trazas, benchmarks y evaluadores validados. Vídeos gratuitos; certificado con Pro. [Curso](https://www.deeplearning.ai/courses/evaluating-and-improving-agentic-applications)
+
+- [ ] **DeepLearning.AI · Adapting Web Applications for AI Agents:** Publicado el 09/12/2026. Hacer una aplicación web descubrible y usable por agentes (agent skills, WebMCP, MCP Apps, autorización y pagos). Aplicable a MyTalent. [Curso](https://www.deeplearning.ai/courses/adapting-web-applications-for-ai-agents)
+
+### Certificaciones nuevas de agentes
+
+- [ ] **GitHub Certified: Agentic AI Developer (GH-600):** Agentes dentro del ciclo de desarrollo: arquitectura, MCP y permisos de herramientas, memoria y estado, evaluación, coordinación multi-agente y guardrails. Examen de 120 min en inglés, 126 € en España. Objetivo de certificación 2027.
+
+- [ ] **Google Cloud Professional Agentic Architect:** Lanzada el 11/11/2026. Examen proctorizado más labs prácticos en Google Skills, 200 USD, validez de 1 año. Recomendado: 3+ años de cloud y 1+ año construyendo agentes en Google Cloud; para más adelante en la ruta GCP. [FAQ oficial](https://support.google.com/cloud-certification/answer/18080541)
+
+- [ ] **CompTIA AgentOps+ (beta AG1-001):** Beta gratuita del 01/12/2026 al 18/02/2027 para operar agentes en producción (despliegue, gobernanza, observabilidad y coste). Busca perfiles con 3-4 años de DevOps/cloud; resultados en verano de 2027. [Anuncio oficial](https://www.comptia.org/en/blog/comptia-seeks-qualified-it-professionals-for-the-agentops-beta-exam/)
+
+### Notas de actualización
+
+- ⚠️ **AI-102 retirado:** Microsoft retiró el examen AI-102 el 30/06/2026. Su sustituto es **AI-103 · Azure AI Apps and Agents Developer Associate** (agentes y apps de IA generativa con Microsoft Foundry, en Python).
+
+- ⚠️ **Anthropic CCDV-F:** La certificación oficial Claude Certified Developer – Foundations existe, pero solo pueden examinarse empleados de organizaciones del Claude Partner Network, no particulares.
+
+---
+
 ## ☁️ Cloud Computing (Google Cloud)
 
 Hoja de ruta estratégica para escalar infraestructuras locales (Homelab) a entornos Cloud empresariales:
@@ -189,7 +217,9 @@ Ruta integral de IA Generativa, Fundamentos de C# y Desarrollo de Agentes:
 
 - [ ] **Sistemas Multi-Agente & Guardrails:** Orquestación, delegación entre agentes, protocolos de comunicación y diseño de barandillas de seguridad (guardrails).
 
-### Nivel 3: Ingeniero de IA Asociado (AI-102) 🚀
+### Nivel 3: Azure AI Apps and Agents Developer Associate (AI-103) 🚀
+
+> AI-102 fue retirado el 30/06/2026; AI-103 es su sustituto, centrado en apps y agentes de IA generativa con Microsoft Foundry.
 
 - [ ] Integración de Azure OpenAI y Modelos de Lenguaje (LLMs).
 
